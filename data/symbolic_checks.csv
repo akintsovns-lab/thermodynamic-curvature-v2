@@ -1,0 +1,17 @@
+check,result,pass,run time [s]
+Eq. (R) == Christoffel/Ricci scalar for generic phi,0,PASS,0.7
+"Eq. (R0-general) == Eq. (R0-virial) (A1, B2 arbitrary)",0,PASS,0.1
+"Corollary 1 / counterexamples, 3 test points, 60 digits: MJ","['0', '1.28e-60', '1.75e-57']",PASS,0.7
+"Corollary 1 / counterexamples, 3 test points, 60 digits: classical Tsallis q=6/5","['-5.46e-60', '0', '0']",PASS,0.7
+"Corollary 1 / counterexamples, 3 test points, 60 digits: escort q=6/5","['-1.31e-59', '0', '0']",PASS,0.7
+"Corollary 1 / counterexamples, 3 test points, 60 digits: anisotropic beta^2 exp(-gamma/beta^2) (non-zero expected)","['0.916', '3.08', '0.238']",PASS,0.7
+"Corollary 1 / counterexamples, 3 test points, 60 digits: two-level FD (flat, no homothety)","['2.02e-58', '0', '1.1e-56']",PASS,0.7
+"Corollary 1 / counterexamples, 3 test points, 60 digits: three-level FD (non-zero expected)","['-0.0561', '-0.0158', '-0.273']",PASS,0.7
+Rigidity: delta R[y^0] (3-level DOS),1.94107e-59,PASS,0.1
+Rigidity: delta R[y^1] (3-level DOS),-7.27903e-40,PASS,0.2
+Rigidity: delta R[y^2] (3-level DOS),5.14337e-40,PASS,0.3
+Rigidity: delta R[y^3] (3-level DOS) vs -3 b^2 H3/(2 z H2^2),-1.77771 vs -1.77771,PASS,0.3
+Rigidity: delta R[y^4] (3-level DOS),-2.37028,PASS,0.3
+First-order expansions F_q and F_kappa (residuals),"{'Tsallis first-order residual': 0, 'Kaniadakis first-order residual': 0}",PASS,0.3
+Classical Tsallis: O((q-1)^2) curvature cancels with consistent expansion; truncated expansion leaves it,"{'consistent O(eps^2)': '-2.57e-12', 'truncated O(eps)': '0.593'}",PASS,0.7
+"Dilute van der Waals gas (NR, B2 = b - a/T): R0 == b + a/(3T)",0,PASS,0.5

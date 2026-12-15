@@ -1,0 +1,21 @@
+case,working precision,R_hat,rel. difference to 100-digit reference,digits achieved,run time [s]
+"FD, zeta=1, alpha=1",long double,-0.03619338324381472924,5.11e-18,17.3,0.00
+"FD, zeta=1, alpha=1",30,-0.036193383243814729055,3.29e-31,30.5,0.27
+"FD, zeta=1, alpha=1",50,-0.036193383243814729055,1.86e-49,48.7,0.58
+"FD, zeta=1, alpha=1",80,-0.036193383243814729055,1.09e-79,79.0,0.66
+"BE, zeta=1, alpha=1e-8",long double,526.89293755601712055,4.92e-14,13.3,0.01
+"BE, zeta=1, alpha=1e-8",30,526.89293755604302446,5.59e-25,24.3,0.82
+"BE, zeta=1, alpha=1e-8",50,526.89293755604302446,6.92e-45,44.2,1.82
+"BE, zeta=1, alpha=1e-8",80,526.89293755604302446,2.65e-75,74.6,2.07
+"Tsallis-BE q=6/5, zeta=1, alpha=3",long double,0.00026430909503727237178,8.54e-17,16.1,0.00
+"Tsallis-BE q=6/5, zeta=1, alpha=3",30,0.00026430909503727239434,1.18e-29,28.9,0.54
+"Tsallis-BE q=6/5, zeta=1, alpha=3",50,0.00026430909503727239434,8.92e-50,49.0,1.17
+"Tsallis-BE q=6/5, zeta=1, alpha=3",80,0.00026430909503727239434,7.82e-80,79.1,1.31
+"Kaniadakis-BE kappa=3/20, zeta=1, alpha=1/2",long double,0.027714304271526507672,4.34e-19,18.4,0.00
+"Kaniadakis-BE kappa=3/20, zeta=1, alpha=1/2",30,0.027714304271526507684,4.04e-29,28.4,0.20
+"Kaniadakis-BE kappa=3/20, zeta=1, alpha=1/2",50,0.027714304271526507684,8.71e-50,49.1,0.43
+"Kaniadakis-BE kappa=3/20, zeta=1, alpha=1/2",80,0.027714304271526507684,3.32e-80,79.5,0.49
+"Tsallis-FD q=6/5, m=0, gamma=1e4 (deep dilute)",long double,-7.6038285523976038786e-17,2.23e-16,15.7,0.00
+"Tsallis-FD q=6/5, m=0, gamma=1e4 (deep dilute)",30,-7.603828552397605578e-17,5.88e-30,29.2,0.52
+"Tsallis-FD q=6/5, m=0, gamma=1e4 (deep dilute)",50,-7.603828552397605578e-17,3.01e-49,48.5,1.14
+"Tsallis-FD q=6/5, m=0, gamma=1e4 (deep dilute)",80,-7.603828552397605578e-17,1.9e-79,78.7,1.27

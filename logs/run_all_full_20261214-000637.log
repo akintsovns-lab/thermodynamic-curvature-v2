@@ -1,0 +1,256 @@
+run_all.py mode=full selectors=['--figures', '--tables', '--validation'] started 20261214-000637
+python 3.13.18 on Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39
+  numpy 2.5.3
+  scipy 1.18.1
+  mpmath 1.3.0
+  sympy 1.14.0
+  matplotlib 3.11.2
+  pandas 3.0.5
+  pytest 9.1.1
+
+$ python3 -m pytest -v tests   (cwd=.)
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python3
+cachedir: .pytest_cache
+rootdir: /tmp/r5run/NPB-D-26-02640_Code_and_Data_Revised
+plugins: anyio-4.15.1
+collecting ... collected 115 items
+
+tests/test_curvature.py::test_sign_convention_unit_sphere PASSED         [  0%]
+tests/test_curvature.py::test_flat_cases[0.0-1.0-MJ] PASSED              [  1%]
+tests/test_curvature.py::test_flat_cases[0.0-1.0-Tsallis-cl(q=1.1)] PASSED [  2%]
+tests/test_curvature.py::test_flat_cases[0.0-1.0-Tsallis-cl(q=1.24)] PASSED [  3%]
+tests/test_curvature.py::test_flat_cases[0.0-1.0-escort-cl(q=1.2)] PASSED [  4%]
+tests/test_curvature.py::test_flat_cases[1.0-2.0-MJ] PASSED              [  5%]
+tests/test_curvature.py::test_flat_cases[1.0-2.0-Tsallis-cl(q=1.1)] PASSED [  6%]
+tests/test_curvature.py::test_flat_cases[1.0-2.0-Tsallis-cl(q=1.24)] PASSED [  6%]
+tests/test_curvature.py::test_flat_cases[1.0-2.0-escort-cl(q=1.2)] PASSED [  7%]
+tests/test_curvature.py::test_flat_cases[10.0-12.0-MJ] PASSED            [  8%]
+tests/test_curvature.py::test_flat_cases[10.0-12.0-Tsallis-cl(q=1.1)] PASSED [  9%]
+tests/test_curvature.py::test_flat_cases[10.0-12.0-Tsallis-cl(q=1.24)] PASSED [ 10%]
+tests/test_curvature.py::test_flat_cases[10.0-12.0-escort-cl(q=1.2)] PASSED [ 11%]
+tests/test_curvature.py::test_flat_cases[1.0-300.0-MJ] PASSED            [ 12%]
+tests/test_curvature.py::test_flat_cases[1.0-300.0-Tsallis-cl(q=1.1)] PASSED [ 13%]
+tests/test_curvature.py::test_flat_cases[1.0-300.0-Tsallis-cl(q=1.24)] PASSED [ 13%]
+tests/test_curvature.py::test_flat_cases[1.0-300.0-escort-cl(q=1.2)] PASSED [ 14%]
+tests/test_curvature.py::test_flatness_other_dimensions[1] PASSED        [ 15%]
+tests/test_curvature.py::test_flatness_other_dimensions[2] PASSED        [ 16%]
+tests/test_curvature.py::test_flatness_other_dimensions[4] PASSED        [ 17%]
+tests/test_curvature.py::test_methods_A_B_agree[st0-1-1] PASSED          [ 18%]
+tests/test_curvature.py::test_methods_A_B_agree[st1-1-0.1] PASSED        [ 19%]
+tests/test_curvature.py::test_methods_A_B_agree[st2-0.1--3] PASSED       [ 20%]
+tests/test_curvature.py::test_methods_A_B_agree[st3-1-2] PASSED          [ 20%]
+tests/test_curvature.py::test_methods_A_B_agree[st4-1-0.5] PASSED        [ 21%]
+tests/test_curvature.py::test_methods_A_B_agree[st5-10-12] PASSED        [ 22%]
+tests/test_curvature.py::test_cancellation_free_matches_plain PASSED     [ 23%]
+tests/test_curvature.py::test_metric_symmetric_positive PASSED           [ 24%]
+tests/test_curvature.py::test_nonrelativistic_limit_janyszek_mrugala PASSED [ 25%]
+tests/test_curvature.py::test_ultrarelativistic_plateau PASSED           [ 26%]
+tests/test_curvature.py::test_massless_closed_form PASSED                [ 26%]
+tests/test_curvature.py::test_pair_symmetry_mu0 PASSED                   [ 27%]
+tests/test_curvature.py::test_pair_massless_minus_one_over_s PASSED      [ 28%]
+tests/test_curvature.py::test_gamma_B PASSED                             [ 29%]
+tests/test_occupations.py::test_derivatives_against_sympy[0.3-FD-] PASSED [ 30%]
+tests/test_occupations.py::test_derivatives_against_sympy[0.3-BE-] PASSED [ 31%]
+tests/test_occupations.py::test_derivatives_against_sympy[0.3-MJ-] PASSED [ 32%]
+tests/test_occupations.py::test_derivatives_against_sympy[0.3-Tsallis-FD(q=1.2)-] PASSED [ 33%]
+tests/test_occupations.py::test_derivatives_against_sympy[0.3-Tsallis-BE(q=1.2)-] PASSED [ 33%]
+tests/test_occupations.py::test_derivatives_against_sympy[0.3-Tsallis-cl(q=1.2)-] PASSED [ 34%]
+tests/test_occupations.py::test_derivatives_against_sympy[0.3-escort-BE(q=1.2)-] PASSED [ 35%]
+tests/test_occupations.py::test_derivatives_against_sympy[0.3-Kaniadakis-FD(kappa=0.2)-] PASSED [ 36%]
+tests/test_occupations.py::test_derivatives_against_sympy[0.3-Kaniadakis-BE(kappa=0.2)-] PASSED [ 37%]
+tests/test_occupations.py::test_derivatives_against_sympy[0.3-Kaniadakis-cl(kappa=0.2)-] PASSED [ 38%]
+tests/test_occupations.py::test_derivatives_against_sympy[2.0-FD-] PASSED [ 39%]
+tests/test_occupations.py::test_derivatives_against_sympy[2.0-BE-] PASSED [ 40%]
+tests/test_occupations.py::test_derivatives_against_sympy[2.0-MJ-] PASSED [ 40%]
+tests/test_occupations.py::test_derivatives_against_sympy[2.0-Tsallis-FD(q=1.2)-] PASSED [ 41%]
+tests/test_occupations.py::test_derivatives_against_sympy[2.0-Tsallis-BE(q=1.2)-] PASSED [ 42%]
+tests/test_occupations.py::test_derivatives_against_sympy[2.0-Tsallis-cl(q=1.2)-] PASSED [ 43%]
+tests/test_occupations.py::test_derivatives_against_sympy[2.0-escort-BE(q=1.2)-] PASSED [ 44%]
+tests/test_occupations.py::test_derivatives_against_sympy[2.0-Kaniadakis-FD(kappa=0.2)-] PASSED [ 45%]
+tests/test_occupations.py::test_derivatives_against_sympy[2.0-Kaniadakis-BE(kappa=0.2)-] PASSED [ 46%]
+tests/test_occupations.py::test_derivatives_against_sympy[2.0-Kaniadakis-cl(kappa=0.2)-] PASSED [ 46%]
+tests/test_occupations.py::test_derivatives_against_sympy[15.0-FD-] PASSED [ 47%]
+tests/test_occupations.py::test_derivatives_against_sympy[15.0-BE-] PASSED [ 48%]
+tests/test_occupations.py::test_derivatives_against_sympy[15.0-MJ-] PASSED [ 49%]
+tests/test_occupations.py::test_derivatives_against_sympy[15.0-Tsallis-FD(q=1.2)-] PASSED [ 50%]
+tests/test_occupations.py::test_derivatives_against_sympy[15.0-Tsallis-BE(q=1.2)-] PASSED [ 51%]
+tests/test_occupations.py::test_derivatives_against_sympy[15.0-Tsallis-cl(q=1.2)-] PASSED [ 52%]
+tests/test_occupations.py::test_derivatives_against_sympy[15.0-escort-BE(q=1.2)-] PASSED [ 53%]
+tests/test_occupations.py::test_derivatives_against_sympy[15.0-Kaniadakis-FD(kappa=0.2)-] PASSED [ 53%]
+tests/test_occupations.py::test_derivatives_against_sympy[15.0-Kaniadakis-BE(kappa=0.2)-] PASSED [ 54%]
+tests/test_occupations.py::test_derivatives_against_sympy[15.0-Kaniadakis-cl(kappa=0.2)-] PASSED [ 55%]
+tests/test_occupations.py::test_exchange_part_without_cancellation PASSED [ 56%]
+tests/test_occupations.py::test_limits_q_to_1_and_kappa_to_0[1] PASSED   [ 57%]
+tests/test_occupations.py::test_limits_q_to_1_and_kappa_to_0[-1] PASSED  [ 58%]
+tests/test_occupations.py::test_limits_q_to_1_and_kappa_to_0[0] PASSED   [ 59%]
+tests/test_occupations.py::test_divergent_moments_rejected[kw0] PASSED   [ 60%]
+tests/test_occupations.py::test_divergent_moments_rejected[kw1] PASSED   [ 60%]
+tests/test_occupations.py::test_divergent_moments_rejected[kw2] PASSED   [ 61%]
+tests/test_occupations.py::test_divergent_moments_rejected[kw3] PASSED   [ 62%]
+tests/test_occupations.py::test_divergent_moments_rejected[kw4] PASSED   [ 63%]
+tests/test_occupations.py::test_divergent_moments_rejected[kw5] PASSED   [ 64%]
+tests/test_occupations.py::test_divergent_moments_rejected[kw6] PASSED   [ 65%]
+tests/test_occupations.py::test_invalid_parameters PASSED                [ 66%]
+tests/test_positivity.py::test_w_positive[bg-1-kw0] PASSED               [ 66%]
+tests/test_positivity.py::test_w_positive[bg--1-kw1] PASSED              [ 67%]
+tests/test_positivity.py::test_w_positive[bg-0-kw2] PASSED               [ 68%]
+tests/test_positivity.py::test_w_positive[tsallis-1-kw3] PASSED          [ 69%]
+tests/test_positivity.py::test_w_positive[tsallis--1-kw4] PASSED         [ 70%]
+tests/test_positivity.py::test_w_positive[escort--1-kw5] PASSED          [ 71%]
+tests/test_positivity.py::test_w_positive[kaniadakis-1-kw6] PASSED       [ 72%]
+tests/test_positivity.py::test_w_positive[kaniadakis--1-kw7] PASSED      [ 73%]
+tests/test_positivity.py::test_det_g_positive[0.1-0.5-bg-1-kw0] PASSED   [ 73%]
+tests/test_positivity.py::test_det_g_positive[0.1-0.5-bg--1-kw1] PASSED  [ 74%]
+tests/test_positivity.py::test_det_g_positive[0.1-0.5-bg-0-kw2] PASSED   [ 75%]
+tests/test_positivity.py::test_det_g_positive[0.1-0.5-tsallis-1-kw3] PASSED [ 76%]
+tests/test_positivity.py::test_det_g_positive[0.1-0.5-tsallis--1-kw4] PASSED [ 77%]
+tests/test_positivity.py::test_det_g_positive[0.1-0.5-escort--1-kw5] PASSED [ 78%]
+tests/test_positivity.py::test_det_g_positive[0.1-0.5-kaniadakis-1-kw6] PASSED [ 79%]
+tests/test_positivity.py::test_det_g_positive[0.1-0.5-kaniadakis--1-kw7] PASSED [ 80%]
+tests/test_positivity.py::test_det_g_positive[1.0-2.0-bg-1-kw0] PASSED   [ 80%]
+tests/test_positivity.py::test_det_g_positive[1.0-2.0-bg--1-kw1] PASSED  [ 81%]
+tests/test_positivity.py::test_det_g_positive[1.0-2.0-bg-0-kw2] PASSED   [ 82%]
+tests/test_positivity.py::test_det_g_positive[1.0-2.0-tsallis-1-kw3] PASSED [ 83%]
+tests/test_positivity.py::test_det_g_positive[1.0-2.0-tsallis--1-kw4] PASSED [ 84%]
+tests/test_positivity.py::test_det_g_positive[1.0-2.0-escort--1-kw5] PASSED [ 85%]
+tests/test_positivity.py::test_det_g_positive[1.0-2.0-kaniadakis-1-kw6] PASSED [ 86%]
+tests/test_positivity.py::test_det_g_positive[1.0-2.0-kaniadakis--1-kw7] PASSED [ 86%]
+tests/test_positivity.py::test_det_g_positive[10.0-0.1-bg-1-kw0] PASSED  [ 87%]
+tests/test_positivity.py::test_det_g_positive[10.0-0.1-bg--1-kw1] PASSED [ 88%]
+tests/test_positivity.py::test_det_g_positive[10.0-0.1-bg-0-kw2] PASSED  [ 89%]
+tests/test_positivity.py::test_det_g_positive[10.0-0.1-tsallis-1-kw3] PASSED [ 90%]
+tests/test_positivity.py::test_det_g_positive[10.0-0.1-tsallis--1-kw4] PASSED [ 91%]
+tests/test_positivity.py::test_det_g_positive[10.0-0.1-escort--1-kw5] PASSED [ 92%]
+tests/test_positivity.py::test_det_g_positive[10.0-0.1-kaniadakis-1-kw6] PASSED [ 93%]
+tests/test_positivity.py::test_det_g_positive[10.0-0.1-kaniadakis--1-kw7] PASSED [ 93%]
+tests/test_symbolic.py::test_eqR_equals_christoffel_generic PASSED       [ 94%]
+tests/test_symbolic.py::test_virial_identity PASSED                      [ 95%]
+tests/test_symbolic.py::test_flat_examples PASSED                        [ 96%]
+tests/test_symbolic.py::test_rigidity_first_order PASSED                 [ 97%]
+tests/test_symbolic.py::test_first_order_expansions PASSED               [ 98%]
+tests/test_symbolic.py::test_second_order_tsallis_cancels PASSED         [ 99%]
+tests/test_symbolic.py::test_vdw_dilute_curvature PASSED                 [100%]
+
+============================= 115 passed in 11.08s =============================
+-> exit 0, 12.6 s
+
+$ python3 validation/reproduce_numbers.py   (cwd=.)
+104 values recomputed in 269.1 s; 2 not agreeing to printed digits
+   BEC-10pct-0.1 alpha below which law holds to 10% (zeta=0.1) 5e-6 3.981071706e-06
+   T2-1-0.1 zt* (zeta=1, kappa=0.1) 0.0920 0.09194958025
+-> exit 0, 269.4 s
+
+$ python3 validation/numerical_statements.py   (cwd=.)
+[PASS] R_FD < 0 and R_BE > 0 for 0 < zt < 1 (single species): FD<0: True; BE>0: True
+[PASS] R_hat_FD and R_hat_BE increase monotonically with zt: monotonic: True
+[PASS] Degenerate FD (zt > 1): R < 0 and |R| decreasing: zeta=0.1: -0.0336, -0.0166, -0.00272, -0.000332, -3.03e-05; zeta=1: -0.0234, -0.0122, -0.00233, -0.000313, -2.98e-05; zeta=10: -0.00326, -0.00225, -0.000845, -0.000195, -2.52e-05
+[PASS] Xi > 0 and decreasing; r0 > 0 and decreasing: min Xi = 0.625078, max Xi = 1.000000
+[PASS] Tsallis FD: R^chi < 0, Tsallis BE: R^chi > 0: sign rule preserved: True
+[PASS] Classical Kaniadakis: R^chi < 0: True
+[PASS] Kaniadakis FD: R^chi < 0: True
+[PASS] Kaniadakis BE: exactly one sign change (R>0 for zt>zt*, R<0 below): one change on every line
+[PASS] Lambda(eps) = -eps dln w/dy > 0 and increasing (classical Tsallis, Kaniadakis): True
+[PASS] 1 <= Upsilon/(2 Xi) < 1.114: min 1.000000, max 1.113136
+[PASS] Eq. (GammaB) agrees with fits of the numerical curvature: max relative difference 7.65e-27
+wrote data/numerical_verification.csv
+-> exit 0, 157.3 s
+
+$ python3 validation/precision_study.py   (cwd=.)
+{'case': 'FD, zeta=1, alpha=1', 'working precision': 'long double', 'R_hat': '-0.03619338324381472924', 'rel. difference to 100-digit reference': '5.11e-18', 'digits achieved': '17.3', 'run time [s]': '0.00'}
+{'case': 'FD, zeta=1, alpha=1', 'working precision': '30', 'R_hat': '-0.036193383243814729055', 'rel. difference to 100-digit reference': '3.29e-31', 'digits achieved': '30.5', 'run time [s]': '0.27'}
+{'case': 'FD, zeta=1, alpha=1', 'working precision': '50', 'R_hat': '-0.036193383243814729055', 'rel. difference to 100-digit reference': '1.86e-49', 'digits achieved': '48.7', 'run time [s]': '0.58'}
+{'case': 'FD, zeta=1, alpha=1', 'working precision': '80', 'R_hat': '-0.036193383243814729055', 'rel. difference to 100-digit reference': '1.09e-79', 'digits achieved': '79.0', 'run time [s]': '0.66'}
+{'case': 'BE, zeta=1, alpha=1e-8', 'working precision': 'long double', 'R_hat': '526.89293755601712055', 'rel. difference to 100-digit reference': '4.92e-14', 'digits achieved': '13.3', 'run time [s]': '0.01'}
+{'case': 'BE, zeta=1, alpha=1e-8', 'working precision': '30', 'R_hat': '526.89293755604302446', 'rel. difference to 100-digit reference': '5.59e-25', 'digits achieved': '24.3', 'run time [s]': '0.82'}
+{'case': 'BE, zeta=1, alpha=1e-8', 'working precision': '50', 'R_hat': '526.89293755604302446', 'rel. difference to 100-digit reference': '6.92e-45', 'digits achieved': '44.2', 'run time [s]': '1.82'}
+{'case': 'BE, zeta=1, alpha=1e-8', 'working precision': '80', 'R_hat': '526.89293755604302446', 'rel. difference to 100-digit reference': '2.65e-75', 'digits achieved': '74.6', 'run time [s]': '2.07'}
+{'case': 'Tsallis-BE q=6/5, zeta=1, alpha=3', 'working precision': 'long double', 'R_hat': '0.00026430909503727237178', 'rel. difference to 100-digit reference': '8.54e-17', 'digits achieved': '16.1', 'run time [s]': '0.00'}
+{'case': 'Tsallis-BE q=6/5, zeta=1, alpha=3', 'working precision': '30', 'R_hat': '0.00026430909503727239434', 'rel. difference to 100-digit reference': '1.18e-29', 'digits achieved': '28.9', 'run time [s]': '0.54'}
+{'case': 'Tsallis-BE q=6/5, zeta=1, alpha=3', 'working precision': '50', 'R_hat': '0.00026430909503727239434', 'rel. difference to 100-digit reference': '8.92e-50', 'digits achieved': '49.0', 'run time [s]': '1.17'}
+{'case': 'Tsallis-BE q=6/5, zeta=1, alpha=3', 'working precision': '80', 'R_hat': '0.00026430909503727239434', 'rel. difference to 100-digit reference': '7.82e-80', 'digits achieved': '79.1', 'run time [s]': '1.31'}
+{'case': 'Kaniadakis-BE kappa=3/20, zeta=1, alpha=1/2', 'working precision': 'long double', 'R_hat': '0.027714304271526507672', 'rel. difference to 100-digit reference': '4.34e-19', 'digits achieved': '18.4', 'run time [s]': '0.00'}
+{'case': 'Kaniadakis-BE kappa=3/20, zeta=1, alpha=1/2', 'working precision': '30', 'R_hat': '0.027714304271526507684', 'rel. difference to 100-digit reference': '4.04e-29', 'digits achieved': '28.4', 'run time [s]': '0.20'}
+{'case': 'Kaniadakis-BE kappa=3/20, zeta=1, alpha=1/2', 'working precision': '50', 'R_hat': '0.027714304271526507684', 'rel. difference to 100-digit reference': '8.71e-50', 'digits achieved': '49.1', 'run time [s]': '0.43'}
+{'case': 'Kaniadakis-BE kappa=3/20, zeta=1, alpha=1/2', 'working precision': '80', 'R_hat': '0.027714304271526507684', 'rel. difference to 100-digit reference': '3.32e-80', 'digits achieved': '79.5', 'run time [s]': '0.49'}
+{'case': 'Tsallis-FD q=6/5, m=0, gamma=1e4 (deep dilute)', 'working precision': 'long double', 'R_hat': '-7.6038285523976038786e-17', 'rel. difference to 100-digit reference': '2.23e-16', 'digits achieved': '15.7', 'run time [s]': '0.00'}
+{'case': 'Tsallis-FD q=6/5, m=0, gamma=1e4 (deep dilute)', 'working precision': '30', 'R_hat': '-7.603828552397605578e-17', 'rel. difference to 100-digit reference': '5.88e-30', 'digits achieved': '29.2', 'run time [s]': '0.52'}
+{'case': 'Tsallis-FD q=6/5, m=0, gamma=1e4 (deep dilute)', 'working precision': '50', 'R_hat': '-7.603828552397605578e-17', 'rel. difference to 100-digit reference': '3.01e-49', 'digits achieved': '48.5', 'run time [s]': '1.14'}
+{'case': 'Tsallis-FD q=6/5, m=0, gamma=1e4 (deep dilute)', 'working precision': '80', 'R_hat': '-7.603828552397605578e-17', 'rel. difference to 100-digit reference': '1.9e-79', 'digits achieved': '78.7', 'run time [s]': '1.27'}
+-> exit 0, 26.7 s
+
+$ python3 validation/reference_convergence.py   (cwd=.)
+FD, zeta=1, alpha=1: largest relative change 8.11e-92 (5.7 s)
+BE, zeta=1, alpha=1e-8: largest relative change 3.16e-92 (17.7 s)
+Tsallis-BE q=6/5, zeta=1, alpha=3: largest relative change 2.12e-99 (11.4 s)
+Kaniadakis-BE kappa=3/20, zeta=1, alpha=1/2: largest relative change 4.11e-100 (4.2 s)
+Tsallis-FD q=6/5, m=0, gamma=1e4 (deep dilute): largest relative change 5.31e-99 (11.3 s)
+-> exit 0, 50.5 s
+
+$ python3 validation/methods_AB_table.py   (cwd=.)
+{'statistics': 'FD', 'zeta': 1, '(m-mu)/T': 1, 'R_hat (A)': '-0.0361933832438147290550708402419', 'R_hat (B)': '-0.0361933832438147290550708402419', 'abs. difference': '1.15e-40', 'rel. difference': '3.17e-39', 'tolerance 1e-25 max(1,|R_A|)': '1.0e-25', 'pass': 'PASS'}
+{'statistics': 'BE', 'zeta': 1, '(m-mu)/T': 0.1, 'R_hat (A)': '0.140595043270998518206916280803', 'R_hat (B)': '0.140595043270998518206916280803', 'abs. difference': '2.87e-42', 'rel. difference': '2.04e-41', 'tolerance 1e-25 max(1,|R_A|)': '1.0e-25', 'pass': 'PASS'}
+{'statistics': 'FD', 'zeta': 0.1, '(m-mu)/T': -3, 'R_hat (A)': '-0.0166187697804701143040188864893', 'R_hat (B)': '-0.0166187697804701143040188864893', 'abs. difference': '2.33e-41', 'rel. difference': '1.4e-39', 'tolerance 1e-25 max(1,|R_A|)': '1.0e-25', 'pass': 'PASS'}
+{'statistics': 'Tsallis-FD(q=1.1)', 'zeta': 1, '(m-mu)/T': 2, 'R_hat (A)': '-0.0062434250069187315177444397705', 'R_hat (B)': '-0.0062434250069187315177444397705', 'abs. difference': '1.09e-41', 'rel. difference': '1.74e-39', 'tolerance 1e-25 max(1,|R_A|)': '1.0e-25', 'pass': 'PASS'}
+{'statistics': 'Kaniadakis-BE(kappa=0.15)', 'zeta': 1, '(m-mu)/T': 0.5, 'R_hat (A)': '0.0277143042715265100006600710037', 'R_hat (B)': '0.0277143042715265100006600710037', 'abs. difference': '7.53e-42', 'rel. difference': '2.72e-40', 'tolerance 1e-25 max(1,|R_A|)': '1.0e-25', 'pass': 'PASS'}
+{'statistics': 'Kaniadakis-cl(kappa=0.2)', 'zeta': 10, '(m-mu)/T': 12, 'R_hat (A)': '-0.00380132907620322047858735153333', 'R_hat (B)': '-0.00380132907620322047858735153333', 'abs. difference': '4.35e-41', 'rel. difference': '1.15e-38', 'tolerance 1e-25 max(1,|R_A|)': '1.0e-25', 'pass': 'PASS'}
+-> exit 0, 2.8 s
+
+$ python3 validation/symbolic_checks.py   (cwd=.)
+[PASS] Eq. (R) == Christoffel/Ricci scalar for generic phi: 0
+[PASS] Eq. (R0-general) == Eq. (R0-virial) (A1, B2 arbitrary): 0
+[PASS] Corollary 1 / counterexamples, 3 test points, 60 digits: MJ: ['0', '1.28e-60', '1.75e-57']
+[PASS] Corollary 1 / counterexamples, 3 test points, 60 digits: classical Tsallis q=6/5: ['-5.46e-60', '0', '0']
+[PASS] Corollary 1 / counterexamples, 3 test points, 60 digits: escort q=6/5: ['-1.31e-59', '0', '0']
+[PASS] Corollary 1 / counterexamples, 3 test points, 60 digits: anisotropic beta^2 exp(-gamma/beta^2) (non-zero expected): ['0.916', '3.08', '0.238']
+[PASS] Corollary 1 / counterexamples, 3 test points, 60 digits: two-level FD (flat, no homothety): ['2.02e-58', '0', '1.1e-56']
+[PASS] Corollary 1 / counterexamples, 3 test points, 60 digits: three-level FD (non-zero expected): ['-0.0561', '-0.0158', '-0.273']
+[PASS] Rigidity: delta R[y^0] (3-level DOS): 1.94107e-59
+[PASS] Rigidity: delta R[y^1] (3-level DOS): -7.27903e-40
+[PASS] Rigidity: delta R[y^2] (3-level DOS): 5.14337e-40
+[PASS] Rigidity: delta R[y^3] (3-level DOS) vs -3 b^2 H3/(2 z H2^2): -1.77771 vs -1.77771
+[PASS] Rigidity: delta R[y^4] (3-level DOS): -2.37028
+[PASS] First-order expansions F_q and F_kappa (residuals): {'Tsallis first-order residual': 0, 'Kaniadakis first-order residual': 0}
+[PASS] Classical Tsallis: O((q-1)^2) curvature cancels with consistent expansion; truncated expansion leaves it: {'consistent O(eps^2)': '-2.57e-12', 'truncated O(eps)': '0.593'}
+[PASS] Dilute van der Waals gas (NR, B2 = b - a/T): R0 == b + a/(3T): 0
+-> exit 0, 4.6 s
+
+$ python3 validation/table2_entry_check.py   (cwd=.)
+{'working precision (digits)': 30, 'DE step': 'default', 'curvature method for root': 'A', 'bisection steps': 60, 'zt* (unrounded)': '0.09194958024812812180115', 'R_hat at root (same method)': '1.0165e-22', 'R_hat at root (other method)': '1.0165e-22', 'rounded to 4 decimals': '0.0919', 'run time [s]': '18.6'}
+{'working precision (digits)': 30, 'DE step': 'default', 'curvature method for root': 'B', 'bisection steps': 60, 'zt* (unrounded)': '0.09194958024812812180115', 'R_hat at root (same method)': '1.0165e-22', 'R_hat at root (other method)': '1.0165e-22', 'rounded to 4 decimals': '0.0919', 'run time [s]': '20.2'}
+{'working precision (digits)': 30, 'DE step': 'h/2 = 0.0078125', 'curvature method for root': 'A', 'bisection steps': 60, 'zt* (unrounded)': '0.09194958024812812180115', 'R_hat at root (same method)': '1.0165e-22', 'R_hat at root (other method)': '1.0165e-22', 'rounded to 4 decimals': '0.0919', 'run time [s]': '38.3'}
+{'working precision (digits)': 50, 'DE step': 'default', 'curvature method for root': 'A', 'bisection steps': 60, 'zt* (unrounded)': '0.09194958024812812180115', 'R_hat at root (same method)': '1.0165e-22', 'R_hat at root (other method)': '1.0165e-22', 'rounded to 4 decimals': '0.0919', 'run time [s]': '41.1'}
+{'working precision (digits)': 50, 'DE step': 'default', 'curvature method for root': 'B', 'bisection steps': 60, 'zt* (unrounded)': '0.09194958024812812180115', 'R_hat at root (same method)': '1.0165e-22', 'R_hat at root (other method)': '1.0165e-22', 'rounded to 4 decimals': '0.0919', 'run time [s]': '45.2'}
+{'working precision (digits)': 50, 'DE step': 'h/2 = 0.00390625', 'curvature method for root': 'A', 'bisection steps': 60, 'zt* (unrounded)': '0.09194958024812812180115', 'R_hat at root (same method)': '1.0165e-22', 'R_hat at root (other method)': '1.0165e-22', 'rounded to 4 decimals': '0.0919', 'run time [s]': '82.7'}
+spread of zt* over all configurations: 0.0
+distance of zt* from the rounding boundary 0.09195: 4.19752e-7
+python 3.13.18, mpmath 1.3.0; total 246.2 s
+wrote data/table2_entry_check.csv
+-> exit 0, 246.3 s
+
+$ python3 validation/discrepancy_report.py   (cwd=.)
+5 entries in data/discrepancy_report.csv (2 not agreeing to printed digits)
+-> exit 0, 0.0 s
+
+$ python3 tables/make_tables.py   (cwd=.)
+wrote tables/out/table1_r0_Xi.{tex,csv} and table2_zstar.{tex,csv}
+-> exit 0, 3.0 s
+
+$ python3 make_fig01.py   (cwd=figures)
+wrote fig1_bg
+-> exit 0, 12.8 s
+
+$ python3 make_fig02.py   (cwd=figures)
+wrote fig2_antiparticles
+-> exit 0, 3.1 s
+
+$ python3 make_fig03.py   (cwd=figures)
+wrote fig3_limits
+-> exit 0, 130.9 s
+
+$ python3 make_fig04.py   (cwd=figures)
+wrote fig4_kaniadakis
+-> exit 0, 14.8 s
+
+Summary: pytest=OK, numbers=OK, numerical statements=OK, precision=OK, reference convergence=OK, methods A/B=OK, symbolic=OK, table2 entry=OK, discrepancies=OK, tables=OK, fig1=OK, fig2=OK, fig3=OK, fig4=OK
+log: logs/run_all_full_20261214-000637.log

@@ -1,0 +1,75 @@
+path,bytes,sha256,category,description
+CHANGELOG.md,4667,cac8b8ff1e95da6c266dd63f9cb00d03f979e7e3d4256e3265372600049b43ee,documentation,Changes of v2.0.0
+CITATION.cff,617,dba4600e70bac49f776a8f1b682ab032da9c6c1bc54eddc3813100423cc1b728,documentation,Citation metadata (no DOI; not deposited)
+LICENSE_PROPOSAL.md,862,92811c7e3a0e7707affa697c6888f80de514500a600c01425974c9f05b6eccf5,documentation,Licence options for the authors; no licence assigned
+README.md,10762,02973d9dae20acf4ff88e456b9be8acbf0f7d676d93af8a6abeb7abe512026d6,documentation,"Overview, installation, running, data layout, results and logs"
+data/compare_with_v1_values.csv,2035,f4b94fce1121123d208658ae7720627ffe0ad80f562fe5d8ba4901fc03bd7da4,validation results,Validation output
+data/discrepancy_report.csv,2641,12617467908b99a7a51bf22d3ccb1d618b7c1873f4d37ef53fdfa39c7a001338,validation results,Validation output
+data/methods_AB_agreement.csv,832,7272375ed1fdb48f2eac7a04e8bc528a33667f58af30e5b60aaffaa2bae47c37,validation results,Validation output
+data/numbers_recomputed.csv,12040,c0f092d664f4b60e06abf0fe3ac8707fc5c92977fe09be2d1d8a194eff829f4c,generated numerical results,"The 104 quoted numbers, printed vs recomputed"
+data/numerical_verification.csv,2757,b1975c074d1cd8227a8071a5b64ab336cd394ee77e11d7b9b62e75c6e16abcc9,validation results,Validation output
+data/precision_study.csv,1806,53d593f6c8b6b7550f79b51d500b09cacd906ce2d3c6684b02d25df7fe2d044f,validation results,Validation output
+data/reference_convergence.csv,1786,625d02c46d9bcc7bb6013dfb4ca6bfc3dd90b4aa5286b5f33dcc56967332fa40,validation results,Validation output
+data/symbolic_checks.csv,1647,3ed8df8917a77308fdf2af04ebe52785e072310619e1a2df7544ad6a6833e326,validation results,Validation output
+data/table2_entry_check.csv,665,0d6e626eb605ab490dfb568076af453f6f34ff6df0d230e1846f56f170b4753f,validation results,Validation output
+docs/TABLE2_CORRECTION.md,3570,8f7ff60b5c96cdc8c7af325e1056e68eb151a77358291334ef5befc6fc86b7c5,documentation,Documentation of the Table 2 correction
+environment.yml,214,dd066d175c781f38baf69344db16c54a607d68c5b06c6302413670238c7fb458,reproducibility,Conda environment with pinned versions
+equation_code_mapping.csv,4685,c1b96d420b931a063a431bfcc3cbfe5d66aa6e75f614a55214c53cb06de5de40,mapping,Final-numbering equations/statements -> functions -> checks
+figure_table_manifest.csv,1980,94824ae7aa99978b481665c2755e0f66eb032ac28cf82b794df47460a6052fb5,mapping,"Figures, tables and results -> scripts -> outputs -> manuscript location"
+figures/_style.py,1437,d119560f9ffc034977e856ecbe7db5e75d818217748e5822622ddff175838257,figure scripts,One script per figure (_style.py: shared plot style)
+figures/make_fig01.py,2388,c4750b6d0c3ac35b83ea8401480c9b6a0da48bd94ac0dcc4c7017971c66a64c9,figure scripts,One script per figure (_style.py: shared plot style)
+figures/make_fig02.py,2497,cce5561989e074a43ff2d9e73dec8e9240bea3aeedd06ca655a70b57b4cf5ded,figure scripts,One script per figure (_style.py: shared plot style)
+figures/make_fig03.py,2043,d44ccbcfbd8668a3662135719a5b98727018958e6da9c812d0e928016e640493,figure scripts,One script per figure (_style.py: shared plot style)
+figures/make_fig04.py,2206,1b53e0428d362a835b517d0a70815274cf6ae880cf29de195af6dd75f2ab5038,figure scripts,One script per figure (_style.py: shared plot style)
+figures/out/fig1_bg.csv,87665,b7c6355bb8d96abb9eeaff45b83b6f79f4c6df7b161402b3ce6885c15bc81095,final figures and plotted data,Figure output (PDF/PNG) or the data of every plotted curve (CSV)
+figures/out/fig1_bg.pdf,24200,02ed5318a4ca2b571e9e7232cf7555762b4f718f6d50a6640b0c7f1a11aa05b5,final figures and plotted data,Figure output (PDF/PNG) or the data of every plotted curve (CSV)
+figures/out/fig1_bg.png,260691,204960f7810cdb98bd5ca17f794f85de657d0651d368eb69eab06cb178b08551,final figures and plotted data,Figure output (PDF/PNG) or the data of every plotted curve (CSV)
+figures/out/fig2_antiparticles.csv,43596,8ec01e9482957a9083d5fd6e3b716bf55e8343c04d70f1f17df678e1efd1e0d9,final figures and plotted data,Figure output (PDF/PNG) or the data of every plotted curve (CSV)
+figures/out/fig2_antiparticles.pdf,31906,62dc426541e1048ec3680ab1fd8684aff19dc069bfe79dbb2b44ba73a7e81aef,final figures and plotted data,Figure output (PDF/PNG) or the data of every plotted curve (CSV)
+figures/out/fig2_antiparticles.png,207303,a937bb9f02f59259393757aaeb12f8a2bf73abcdd282ef341c51eb019e1d436e,final figures and plotted data,Figure output (PDF/PNG) or the data of every plotted curve (CSV)
+figures/out/fig3_limits.csv,68949,48fe565828fe6abb94535ef3e232820a8d9ee410de59fa2dd1d284f486857d39,final figures and plotted data,Figure output (PDF/PNG) or the data of every plotted curve (CSV)
+figures/out/fig3_limits.pdf,34112,2ef559d272a005bfed735f54b0218cde8f08140a8da6f52796562c23a1454107,final figures and plotted data,Figure output (PDF/PNG) or the data of every plotted curve (CSV)
+figures/out/fig3_limits.png,382275,8154b37df1bf1ef34712e6602d2676bd0efe2316f6610b505ada99336b6e7df1,final figures and plotted data,Figure output (PDF/PNG) or the data of every plotted curve (CSV)
+figures/out/fig4_kaniadakis.csv,58877,965d6b4ca9b62c8679a9a52f9ad4a0543acbdc0b2e8ea5c9d061efb2c4f5f6e0,final figures and plotted data,Figure output (PDF/PNG) or the data of every plotted curve (CSV)
+figures/out/fig4_kaniadakis.pdf,22176,04d3d1bfc510fe9b74d3988425af72ae6d0cdd4e508205d15374b886b6691ed8,final figures and plotted data,Figure output (PDF/PNG) or the data of every plotted curve (CSV)
+figures/out/fig4_kaniadakis.png,178086,bf01d60aee0ec6b2f01811d4a7e39b2de4a290234322f1cc6e4da8a122beefdc,final figures and plotted data,Figure output (PDF/PNG) or the data of every plotted curve (CSV)
+logs/compare_with_v1_values_20261214-002330.log,96,04ba4f9c632682a15eac0f1a5a6239d57b679d8b68a00d1daaefecb64fccc9cd,execution logs,Log of a run actually performed
+logs/pytest_20261214-002319.log,10230,5f8fdd4b73a3f7874a9fb3d1c42823ba87c6ac66f009684379c68bce2bb1cc4a,execution logs,Log of a run actually performed
+logs/pytest_results_20261214-002319.xml,12520,d5e170cceea7aecc83c073959e9d02d66bd7ec42ba1710c1591c3453ce1ce934,execution logs,Log of a run actually performed
+logs/run_all_full_20261214-000637.log,23053,f7ca4f3744372bbfc0f9c4f0af461c614d0ff981f0d9057a6cdf926477a0ccfe,execution logs,Log of a run actually performed
+logs/table2_step_control_20261214-002330.log,415,d953b0e12d857fed76262ce51a75fe8b70cebf5e481b21bfdbc21e7ef48bac12,execution logs,Log of a run actually performed
+npbgeom/__init__.py,0,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,source code,Library module
+npbgeom/antiparticles.py,4875,4442937adc6e221626ff6b43776764268a97d12fc8d41ec2e2f3907b495b0c98,source code,Library module
+npbgeom/bec.py,3726,e7f7155429b95212bb02c2e6e61daf63e4d22abb759f6062b37723cb9810b130,source code,Library module
+npbgeom/curvature.py,2511,34b511c8ff249ed1bde75512836def9e003863cb430d5a0a4ca704c2de35c076,source code,Library module
+npbgeom/deformed.py,3906,6e244147df7e910df7a032bb1f8ebfd1ce8959309e744225b4fb37a04799ece7,source code,Library module
+npbgeom/domain_checks.py,2456,68625bf961eedc5f66fd9eb09e843b37df5b2924b2ebacce99f2bca8a0366261,source code,Library module
+npbgeom/flatness_rigidity.py,7505,2e0a3cb4f514ebba2ff5645a3013a523a76b62acb31be499b517830995442026,source code,Library module
+npbgeom/metric_curvature.py,7428,56f24cc832a5ee00630e9e3a54467707b1df87b135e07eba01a743fba82a634b,source code,Library module
+npbgeom/moments.py,10083,e6f474c12384a7acd7120e7bd94f94412ca5d895199b033669897a714fbcb4ac,source code,Library module
+npbgeom/occupations.py,9985,0649c39d1703f0ba9d94b4d12abe60b39d92bb9ccb4ab3f1903e8a7858c23429,source code,Library module
+npbgeom/virial.py,6946,5b284a061adf0d586b6ff1a35ecde1eda8b2bca6506e6327887210ddb2deacce,source code,Library module
+requirements.txt,173,545e5bd9798e27de709e8f29b6f43faeeedfcd3f3a0cdbab53baa0a365399587,reproducibility,Pinned Python dependencies
+run_all.py,3232,66b57294ff9f38985ea900cd7f2a485e92e9fb06d10fa646dcbfe8efd0dbbe7e,reproducibility,"Runs tests, validation, tables and figures and writes a time-stamped log"
+tables/make_tables.py,2339,94b1a9a5f95f7652ce5d1b02e1e89c066df50fe9d7581e640faea29493bf5de8,table scripts,Script generating Tables 1 and 2
+tables/out/table1_r0_Xi.csv,408,6e5a6804aad5c6f8ff597008ca049003ec367c234b13f6d54f6cab38f39c477f,final tables,Table output (LaTeX body; CSV with printed and unrounded values)
+tables/out/table1_r0_Xi.tex,299,6d97e0199616097695e579c03082e9e812c547611d52ad4dfe78f773f2171d7f,final tables,Table output (LaTeX body; CSV with printed and unrounded values)
+tables/out/table2_zstar.csv,670,a8a979c8f2181911d7ad210cffd7581287aeab5e06d780afd1a2a8dde6abadc9,final tables,Table output (LaTeX body; CSV with printed and unrounded values)
+tables/out/table2_zstar.tex,410,59020d018b4770e852679d179a0b07f438b3eb8245892d65267f71da1efc90c8,final tables,Table output (LaTeX body; CSV with printed and unrounded values)
+tests/conftest.py,102,c14e668d5405e68ee34b3572ef50e8f3733343c7d3c4f80ab3205bb851928afe,tests,pytest suite
+tests/test_curvature.py,4289,e3b0d3c2701c7ac708ed4d2351615c93b448b46cfd06a2bb09160bcb2b396061,tests,pytest suite
+tests/test_occupations.py,3438,4e96c178b85f79dcd815dac1c2ac9e9cbba91e5a7d6a777e1f3f5e48286a5a5a,tests,pytest suite
+tests/test_positivity.py,1073,c6c9c3bc2dee31cff83811f783e791fb3c70cfdda7578666774d1864be41fd9c,tests,pytest suite
+tests/test_symbolic.py,1346,14d239cf2b27ea5f1779ceb547f011fffa10e0fa3f3a66ec8bf2b08e668909a2,tests,pytest suite
+validation/compare_with_v1_values.py,2062,4bf119406f806c354ce7ca400406de390f2b389c8a3b8aed3fe4d80620eada62,validation scripts,Script writing a validation result in data/
+validation/discrepancy_report.py,3559,51d7b755e15001dd475c9f69dbabc5f097e0d884aef61aecc458cb2c77e3b5f8,validation scripts,Script writing a validation result in data/
+validation/methods_AB_table.py,1879,8b9499663682a2d22008f4c47929ca69f09e1880ef281d38f33f406ed429eaef,validation scripts,Script writing a validation result in data/
+validation/numerical_statements.py,8097,70956eacac8e9f6c91b3a2f048be1002b60fb1ea36d73ec7790aa1562b86a20d,validation scripts,Script writing a validation result in data/
+validation/precision_cases.py,668,e7a9f361264a16028db011c0ad244bab9775becba92f4337845d444f6724ee4a,validation scripts,Script writing a validation result in data/
+validation/precision_study.py,1809,f7b2d16efa2ce1fb352188094866a8e11583fd1462d4851b486bd2922d552f57,validation scripts,Script writing a validation result in data/
+validation/reference_convergence.py,1966,3e1171f3a48f59e8f43bde8b84bf3e44c1b8f2d03a8fc67d0f6f3fa4c6819854,validation scripts,Script writing a validation result in data/
+validation/reproduce_numbers.py,12905,16bf057d70d2b07bf6a8ff505e0a9cff61a87cdf2e2d100d79b13c83cfcd4a88,validation scripts,Script writing a validation result in data/
+validation/symbolic_checks.py,2246,299e6eb1bb57c873492605ba1312689f1acb8136dd269fb177e4b91eed5426bb,validation scripts,Script writing a validation result in data/
+validation/table2_entry_check.py,3433,c56b525ce484f100e4662c5d705b74a627d4e405fdcc943c2c1fdded2185ab33,validation scripts,Script writing a validation result in data/
+validation/table2_step_control.py,1661,96a4ac651841bc627d4bbbdc4886234083d50f6b7d3af63aa2b360663b16d2d3,validation scripts,Control of the quadrature step for the Table 2 entry check (prints to a log in logs/)
+zenodo_metadata.json,1376,22943a215f734dfafc939969ed294f7ab5a801c0358996f1bbd73c610872fa03,documentation,Draft Zenodo metadata prepared locally; not uploaded

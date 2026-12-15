@@ -1,0 +1,21 @@
+{
+  "_comment": "Draft metadata for a possible Zenodo deposit, prepared locally. Not uploaded, no DOI reserved. Licence and the relation to 10.5281/zenodo.23746821 (isNewVersionOf would place v2.0.0 under the same concept record) to be decided by the corresponding author.",
+  "metadata": {
+    "upload_type": "software",
+    "title": "Code and data for: Thermodynamic curvature of relativistic ideal gases: flatness, the second virial coefficient and deformed statistics (revised)",
+    "version": "2.0.0",
+    "creators": [
+      {"name": "Akintsov, N. S."},
+      {"name": "Nevecheria, A. P."},
+      {"name": "Andreev, S. N."},
+      {"name": "Qin, Qing-Hua"}
+    ],
+    "description": "Python package that recomputes the numbers, tables and figures of the revised manuscript NPB-D-26-02640 (Nuclear Physics B), re-runs its numerical results and symbolic checks, and reports the precision achieved and all differences from the printed values.",
+    "keywords": ["thermodynamic geometry", "Ruppeiner curvature", "relativistic ideal gas", "Tsallis statistics", "Kaniadakis statistics", "Bose-Einstein condensation"],
+    "license": "TO BE CHOSEN (see LICENSE_PROPOSAL.md; the v1.0.0 and v1.0.1 deposits used MIT)",
+    "related_identifiers": [
+      {"relation": "isNewVersionOf", "identifier": "10.5281/zenodo.23746821", "scheme": "doi"}
+    ],
+    "language": "eng"
+  }
+}

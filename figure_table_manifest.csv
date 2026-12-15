@@ -1,0 +1,15 @@
+Item,Script,Outputs,Data,Run time (full run),Manuscript location (final revised numbering; article pages of the final PDFs)
+Figure 1,figures/make_fig01.py,figures/out/fig1_bg.pdf; .png,figures/out/fig1_bg.csv,~12 s,Sec. 4.2-4.3; Fig. 1 on p. 18
+Figure 2,figures/make_fig02.py,figures/out/fig2_antiparticles.pdf; .png,figures/out/fig2_antiparticles.csv,~4 s,Sec. 4.4; Fig. 2 on p. 21
+Figure 3,figures/make_fig03.py,figures/out/fig3_limits.pdf; .png,figures/out/fig3_limits.csv,~2 min,Sec. 5.1-5.2; Fig. 3 on p. 26
+Figure 4,figures/make_fig04.py,figures/out/fig4_kaniadakis.pdf; .png,figures/out/fig4_kaniadakis.csv,~16 s,Sec. 5.3; Fig. 4 on p. 27
+Table 1,tables/make_tables.py,tables/out/table1_r0_Xi.tex; tables/out/table1_r0_Xi.csv,data/numbers_recomputed.csv,see log,Sec. 4.1; Table 1 on p. 17
+Table 2,tables/make_tables.py,tables/out/table2_zstar.tex; tables/out/table2_zstar.csv,data/numbers_recomputed.csv,see log,Sec. 5.3; Table 2 on p. 28
+Table C.3 (status); Numerical results 1-5,validation/numerical_statements.py; validation/symbolic_checks.py,data/numerical_verification.csv; data/symbolic_checks.csv,-,see log,"Appendix C.2 (Table C.3 on p. 40); Secs. 4.1, 4.2, 5.1-5.3"
+All quoted numbers,validation/reproduce_numbers.py,data/numbers_recomputed.csv,-,see log,throughout
+Discrepancies,validation/discrepancy_report.py,data/discrepancy_report.csv,-,see log,-
+Precision study,validation/precision_study.py,data/precision_study.csv,-,see log,Appendix B
+Table 2 entry zt*(zeta=1; kappa=0.10),validation/table2_entry_check.py,data/table2_entry_check.csv,-,~4 min (--quick ~2 min),Sec. 5.3 (Table 2)
+Cross-check with v1 values,validation/compare_with_v1_values.py (needs V1_DATA),data/compare_with_v1_values.csv,-,<1 s,Appendix B
+Reference convergence,validation/reference_convergence.py,data/reference_convergence.csv,-,~1 min (full run only),Appendix B
+Methods A/B agreement,validation/methods_AB_table.py,data/methods_AB_agreement.csv,-,see log,Appendix B

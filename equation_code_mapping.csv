@@ -1,0 +1,37 @@
+Equation/statement (revised numbering),Quantity,Module.function,Validated by
+Eq. (3),master occupation n_{sigma,a}(y) and derivatives,occupations.occupation_derivs,tests/test_occupations.py (sympy derivatives)
+Eq. (4),deformed exponentials e_q and e_kappa,occupations.deformed_exp,tests/test_occupations.py
+Eq. (6),Massieu potential and its derivatives (quadrature),moments.phi_derivatives,validation/precision_study.py
+Eq. (7),Hessian metric g_ij,moments.phi_derivatives (order 2),tests/test_positivity.py
+Eq. (8),existence window kappa<1/4; q<5/4,domain_checks.check_q / check_kappa,tests/test_occupations.py::test_divergent_moments_rejected
+Eq. (9),scalar curvature (3x3 determinant; method A),metric_curvature.ricci_scalar_hessian,flatness_rigidity.check_convention_generic; metric_curvature.sphere_test
+Eq. (9) (method B),Christoffel -> Riemann -> Ricci,metric_curvature.ricci_scalar_christoffel,tests/test_curvature.py (A vs B)
+App. B,cancellation-free determinant,metric_curvature.ricci_scalar_cancellation_free,tests/test_curvature.py
+Eq. (10),reduced curvature R_hat,curvature.R_hat,all validation scripts
+Prop. 1 / Cor. 1,flat MJ; classical Tsallis; escort,flatness_rigidity.check_flat_examples,validation/symbolic_checks.py
+Prop. 2,first-order rigidity delta R[y^n],flatness_rigidity.first_order_deltaR,validation/symbolic_checks.py
+Sec. 3,second-order Tsallis cancellation,flatness_rigidity.second_order_tsallis_cancellation,validation/symbolic_checks.py
+Eq. (17) / (A.4),dilute curvature from B2,virial.symbolic_check_R0,validation/symbolic_checks.py
+Eq. (18),second virial coefficient B2,virial.B2_reduced,validation/reproduce_numbers.py
+Eq. (19) / (A.5),R0 = -2 Xi B2; Xi; r0,virial.Xi / virial.r0 / virial.Xi_from_cumulants,validation/reproduce_numbers.py (Table 1)
+Eq. (20),UR and NR limits of r0,virial.r0_UR / virial.r0_NR,validation/reproduce_numbers.py
+Num. result 1,Xi > 0; r0 decreasing,virial.Xi,validation/numerical_statements.py
+Num. result 2 / Eq. (21),single-species sign rule and monotonicity,curvature.R_hat,validation/numerical_statements.py
+Eq. (22),massless closed form,antiparticles / curvature (m=0),validation/reproduce_numbers.py
+Eq. (24) / (A.8),condensation amplitude Gamma_B,bec.Gamma_B / bec.Gamma_B_limits / bec.NR_coefficient,validation/numerical_statements.py (fit) and reproduce_numbers.py
+Eq. (26),massless logarithmic coefficient 0.16755,bec.massless_log_coefficient,validation/reproduce_numbers.py
+Sec. 4.3,10% validity thresholds; local exponent,bec.validity_threshold / bec.local_exponent,validation/reproduce_numbers.py; data/discrepancy_report.csv
+Eq. (27),classical pair R_MJ+-,antiparticles.R_MJ_pm_closed,validation/reproduce_numbers.py (closed form vs quadrature)
+Eq. (28)-(29),pair at mu=0; massless pair R=-1/s,antiparticles.massless_pair_values / RP_over_T_pair,validation/reproduce_numbers.py
+Sec. 4.4,mu*; pair amplitude ratios; hadron-gas values in fm^3,antiparticles.mu_star / pair_table_alpha / physical_table / neutral_table,validation/reproduce_numbers.py
+Eq. (30),Tsallis dilute law C(q) (coefficient linear in the formal exchange parameter a); check of -a R_hat gbar^4 -> C(q) (FD branch a=+1),deformed.C_q / deformed.tsallis_dilute_check,validation/reproduce_numbers.py (C-check-1000/10000)
+Eq. (32),escort dilute law C_e(q); check of -a R_hat gbar^3 -> C_e(q) (FD branch a=+1),deformed.C_escort / deformed.tsallis_dilute_check(escort=True),validation/reproduce_numbers.py (Ce-check-1000/10000)
+Num. result 3,Tsallis sign rule,curvature.R_hat,validation/numerical_statements.py
+Eq. (33),O(kappa^2) Kaniadakis curvature -kappa^2 Upsilon/rho_0 (rho_0 = z A1 MJ reference density); Upsilon,deformed.R_kappa_leading / virial.Upsilon,validation/reproduce_numbers.py
+Eq. (34),Kaniadakis deep-dilute law K(kappa),deformed.K_kappa / kaniadakis_dilute_check,validation/reproduce_numbers.py
+Num. result 4,Kaniadakis classical and FD signs,curvature.R_hat,validation/numerical_statements.py
+Eq. (35),crossover condition rho_* |B2| = kappa^2 Upsilon/(2 Xi) with rho_* = rho_0(beta; gamma_*) the MJ reference density at the crossover; bounds on Upsilon/2Xi,deformed.crossover_ratio,validation/numerical_statements.py
+Num. result 5 / Table 2,single sign change; zt*,deformed.zt_star / deformed.count_sign_changes,tables/make_tables.py; validation/numerical_statements.py
+Sec. 6.1,dilute van der Waals curvature b + a/(3T),virial.vdw_dilute_R0,validation/symbolic_checks.py; tests/test_symbolic.py
+Lemma 4 / Eq. (C.1),w > 0 and det g > 0,occupations.occupation_derivs; moments.phi_derivatives,tests/test_positivity.py
+Sec. 4.3 (ground state),curvature with the ground state kept,bec.R_hat_with_ground_state,tests/test_curvature.py
